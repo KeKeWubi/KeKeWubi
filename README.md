@@ -19,7 +19,7 @@
 
 ```tree
 Rime/	                              #所有可用平台都是这个配置目录
-├─ default.custom.yaml              #全局补丁
+├─ default.custom.yaml              #全局补丁，修改本文件可以删除“不”用的方案（文件内有说明）
 三套输入方案：
 ├─ keke_wubi_86.schema.yaml            #86版五笔方案
 ├─ keke_wubi_98.schema.yaml            #98版五笔方案
